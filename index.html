@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>退货闹钟 Support</title>
+  <style>
+    :root {
+      --bg: #fff5ef;
+      --ink: #3f2417;
+      --muted: #7d5b49;
+      --card: rgba(255,255,255,.88);
+      --line: rgba(231, 103, 49, .14);
+      --accent: #ef5d2f;
+      --good: #1f8c56;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Helvetica Neue", sans-serif;
+      background:
+        radial-gradient(circle at top right, rgba(239,93,47,.18), transparent 28%),
+        radial-gradient(circle at 12% 18%, rgba(255,186,132,.22), transparent 24%),
+        var(--bg);
+      color: var(--ink);
+    }
+    .wrap {
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 48px 20px 72px;
+    }
+    .hero, .card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 28px;
+      box-shadow: 0 18px 40px rgba(63, 36, 23, .06);
+    }
+    .hero { padding: 36px; margin-bottom: 20px; }
+    .card { padding: 28px; margin-top: 18px; }
+    h1, h2 { margin: 0 0 12px; }
+    h1 { font-size: 42px; }
+    h2 { font-size: 24px; }
+    p, li { color: var(--muted); line-height: 1.7; }
+    .badge {
+      display: inline-block;
+      margin-bottom: 16px;
+      padding: 8px 14px;
+      border-radius: 999px;
+      background: rgba(239,93,47,.1);
+      color: var(--accent);
+      font-weight: 700;
+    }
+    .grid {
+      display: grid;
+      gap: 18px;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    }
+    a { color: var(--accent); text-decoration: none; }
+    ul { padding-left: 20px; margin: 0; }
+    .good { color: var(--good); font-weight: 600; }
+    footer { margin-top: 28px; color: var(--muted); font-size: 14px; }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <section class="hero">
+      <div class="badge">退货闹钟 / ReturnAlarm</div>
+      <h1>别再因为忘记退货，白白亏一笔钱。</h1>
+      <p>退货闹钟是一款 iPhone 本地退货期限提醒工具。你只需要记录商品、购买日期和退货期限，它就会自动算出截止日，并把最急的订单排到最前面。</p>
+    </section>
+
+    <section class="grid">
+      <article class="card">
+        <h2>支持信息</h2>
+        <p>如果你在使用中遇到问题，正式发布后这里会补充支持邮箱与常见问题入口。</p>
+        <p class="good">当前状态：上架准备中。</p>
+      </article>
+
+      <article class="card">
+        <h2>应用特点</h2>
+        <ul>
+          <li>自动计算退货截止日和剩余天数</li>
+          <li>首页直接显示今天到期、7 天内到期、待到账订单</li>
+          <li>支持记录已寄回、待到账、已到账</li>
+          <li>一次性下载付费，不做订阅</li>
+        </ul>
+      </article>
+    </section>
+
+    <article class="card">
+      <h2>隐私政策</h2>
+      <p>应用不接入账号系统，不上传订单和收据到开发者服务器。通知和照片权限仅用于你主动开启的退货提醒和收据选择。</p>
+      <p><a href="./privacy.html">查看完整隐私政策</a></p>
+    </article>
+
+    <footer>
+      Copyright © 2026 ReturnAlarm
+    </footer>
+  </main>
+</body>
+</html>
